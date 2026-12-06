@@ -8,7 +8,7 @@ on:
       - main
 jobs:
   release:
-    uses: "Mosher-Labs/.github/.github/workflows/release.yml@main"
+    uses: "Mosher-Labs/.github/.github/workflows/release.yml@f4221a86b43b538ca232f6bb3d41ebdbf3e4fa12" # main
     secrets: inherit
     permissions:
       contents: write

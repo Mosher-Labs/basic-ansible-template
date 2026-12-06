@@ -9,4 +9,4 @@ permissions:
 
 jobs:
   pre-commit:
-    uses: "Mosher-Labs/.github/.github/workflows/stale.yml@main"
+    uses: "Mosher-Labs/.github/.github/workflows/stale.yml@f4221a86b43b538ca232f6bb3d41ebdbf3e4fa12" # main
