@@ -9,4 +9,4 @@ permissions: read-all
 
 jobs:
   pre-commit:
-    uses: "Mosher-Labs/.github/.github/workflows/pre-commit.yml@main"
+    uses: "Mosher-Labs/.github/.github/workflows/pre-commit.yml@f4221a86b43b538ca232f6bb3d41ebdbf3e4fa12" # main
