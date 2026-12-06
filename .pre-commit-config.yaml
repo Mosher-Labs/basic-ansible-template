@@ -41,7 +41,7 @@ repos:
     hooks:
       - id: conventional-pre-commit
   - repo: https://github.com/ansible/ansible-lint
-    rev: a2bc8b8b13a80802215856c56823d85007d3baf5  # frozen: v25.12.2
+    rev: b5609548ec49df35aabb89b6cb71de8f398cd195  # frozen: v26.11.1
     hooks:
       - id: ansible-lint
         language_version: python3.14
